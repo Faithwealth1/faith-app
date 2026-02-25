@@ -1,0 +1,306 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@800&display=swap");
+
+@font-face {
+  font-family: "Axiforma";
+  font-style: normal;
+  font-weight: 800;
+  src:
+    url("https://fonts.cdnfonts.com/css/axiforma") format("woff2"),
+    url("https://fonts.cdnfonts.com/css/axiforma") format("woff");
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+*:focus {
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: #ffffff;
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  height: 100vh;
+  width: 100%;
+  max-width: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background-color: #ffffff;
+  position: relative;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: none;
+}
+
+.card {
+  width: 100%;
+  max-width: 400px;
+  padding: 0 40px 20px 40px;
+  padding-top: 0;
+  background: #ffffff;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.form-box {
+  background: #ffffff;
+  width: 400px;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+  width: 90px;
+  height: auto;
+  display: block;
+  margin: 0;
+  margin-bottom: 0;
+  padding: 0;
+  max-width: 100%;
+  opacity: 1;
+  filter: contrast(1.1) brightness(1.05);
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
+
+h1.title {
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1 !important;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.title {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  margin-bottom: 0;
+  padding: 0;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+  gap: 12px;
+  line-height: 1;
+}
+
+.title-text {
+  font-family: "League Spartan", "Inter", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  color: #000000;
+  padding: 0;
+  display: inline-block;
+  margin: 0;
+  margin-top: 10px;
+  line-height: 1;
+  font-size: 35px;
+}
+
+.field {
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background-color: #ffffff;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #ddd;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #1e3a8a;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 0;
+  text-decoration: underline;
+}
+
+.link-btn.inline {
+  display: inline;
+  text-decoration: underline;
+  padding: 4px 8px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: gray;
+  margin-top: 14px;
+  margin-bottom: 14px; /* move the form closer to the logo */
+  margin: 14px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+label {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+input[type="email"],
+input[type="password"] {
+  padding: 12px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background-color: #ffffff;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+  outline: none;
+  border-color: #ddd;
+  -webkit-appearance: none;
+  appearance: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media screen and (max-width: 768px) {
+  .page {
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .card {
+    padding: 30px 20px;
+  }
+
+  input[type="email"],
+  input[type="password"] {
+    font-size: 16px; /* Prevents zoom on iOS */
+  }
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.remember input {
+  margin-right: 6px;
+}
+
+.recover {
+  text-decoration: none;
+  color: #1e3a8a;
+}
+
+.primary-btn {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #1e3a8a;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.primary-btn:hover {
+  background-color: #162d6b;
+}
+
+.divider {
+  text-align: center;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.divider span {
+  background: white;
+  padding: 0 10px;
+  color: gray;
+}
+
+.secondary-btn {
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: white;
+  color: #000000;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.secondary-btn:hover {
+  color: white;
+}
+
+.signup-text {
+  text-align: center;
+  font-size: 14px;
+}
+
+.signup-text a {
+  color: #1e3a8a;
+  text-decoration: none;
+  padding: 5px 0px;
+}
+.createSpecial {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.createSpecial:hover {
+  color: white;
+}

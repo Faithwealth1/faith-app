@@ -1,0 +1,115 @@
+.container {
+  max-width: 400px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.logo {
+  display: block;
+  margin: 0 auto 10px;
+  width: 80px;
+  height: auto;
+  max-width: 80px;
+  max-height: 50px;
+  object-fit: contain;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+form {
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #f0f0f0;
+  border-radius: 5px;
+  background-color: #f0f0f0;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus {
+  border-color: #f0f0f0;
+  outline: none;
+  box-shadow: none;
+}
+
+/* Style for the phone input (overrides library defaults if needed) */
+.PhoneInput {
+  background-color: #f0f0f0;
+  border-radius: 5px;
+  padding: 10px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.PhoneInputInput {
+  border: none;
+  background: transparent;
+  width: 100%;
+  padding: 0;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.PhoneInputInput:focus,
+.PhoneInputInput:focus-visible {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.PhoneInput:focus-within {
+  outline: none;
+  box-shadow: none;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.checkbox input {
+  margin-right: 10px;
+  accent-color: blue; /* Makes checkbox blue like in screenshot */
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: darkblue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: darkblue;
+}
